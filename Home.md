@@ -24,6 +24,7 @@ A read-only view of the repo's docs. The source of truth is the [repo](https://g
 
 ### Pipeline
 
+- [Pipeline Agent Records](Pipeline-Agent-Records)
 - [Pipeline Architecture](Pipeline-Architecture)
 - [Pipeline Ci](Pipeline-Ci)
 - [Pipeline Governance](Pipeline-Governance)

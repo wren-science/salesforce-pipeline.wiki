@@ -22,6 +22,7 @@
 
 ### Pipeline
 
+- [Pipeline Agent Records](Pipeline-Agent-Records)
 - [Pipeline Architecture](Pipeline-Architecture)
 - [Pipeline Ci](Pipeline-Ci)
 - [Pipeline Governance](Pipeline-Governance)
