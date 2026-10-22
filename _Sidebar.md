@@ -14,5 +14,6 @@
 ### Pipeline
 
 - [Pipeline Architecture](Pipeline-Architecture)
+- [Pipeline Ci](Pipeline-Ci)
 - [Pipeline Handover](Pipeline-Handover)
 - [Pipeline Sfdx Hardis](Pipeline-Sfdx-Hardis)

@@ -16,5 +16,6 @@ A read-only view of the repo's docs. The source of truth is the [repo](https://g
 ### Pipeline
 
 - [Pipeline Architecture](Pipeline-Architecture)
+- [Pipeline Ci](Pipeline-Ci)
 - [Pipeline Handover](Pipeline-Handover)
 - [Pipeline Sfdx Hardis](Pipeline-Sfdx-Hardis)
