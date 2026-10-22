@@ -24,6 +24,7 @@
 
 - [Pipeline Architecture](Pipeline-Architecture)
 - [Pipeline Ci](Pipeline-Ci)
+- [Pipeline Governance](Pipeline-Governance)
 - [Pipeline Handover](Pipeline-Handover)
 - [Pipeline Rules](Pipeline-Rules)
 - [Pipeline Sfdx Hardis](Pipeline-Sfdx-Hardis)
